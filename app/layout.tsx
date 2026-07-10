@@ -3,6 +3,7 @@ import "./globals.css";
 import { Inter, Space_Grotesk } from "next/font/google";
 import BackgroundEffects from "@/components/background/BackgroundEffects";
 import StarField from "@/components/background/StarField";
+import { Analytics } from "@vercel/analytics/next";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -31,6 +32,7 @@ export default function RootLayout({
         <BackgroundEffects />
         <StarField />
         {children}
+        <Analytics />
       </body>
     </html>
   );
